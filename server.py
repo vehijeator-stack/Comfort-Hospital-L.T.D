@@ -7,7 +7,7 @@ import re
 import secrets
 import sqlite3
 from contextlib import contextmanager
-from datetime import datetime, timedelta
+from datetime import UTC, datetime, timedelta
 from functools import wraps
 from pathlib import Path
 
@@ -71,7 +71,7 @@ def prevent_api_caching(response):
                         request.method,
                         request.path,
                         response.status_code,
-                        datetime.utcnow().isoformat(timespec="seconds"),
+                        datetime.now(UTC).isoformat(timespec="seconds"),
                     ),
                 )
     response.headers["X-Content-Type-Options"] = "nosniff"
@@ -245,7 +245,7 @@ def initialize_users() -> None:
                     "Clinic Administrator",
                     admin_email,
                     generate_password_hash(admin_password),
-                    datetime.utcnow().isoformat(timespec="seconds"),
+                    datetime.now(UTC).isoformat(timespec="seconds"),
                 ),
             )
 
@@ -310,11 +310,11 @@ def enforce_csrf():
 
 
 def today_iso() -> str:
-    return (datetime.utcnow()).date().isoformat()
+    return datetime.now(UTC).date().isoformat()
 
 
 def future_iso(days: int) -> str:
-    return (datetime.utcnow() + timedelta(days=days)).date().isoformat()
+    return (datetime.now(UTC) + timedelta(days=days)).date().isoformat()
 
 
 def default_state() -> dict:
@@ -595,7 +595,7 @@ def register_staff():
                     full_name,
                     email,
                     generate_password_hash(password),
-                    datetime.utcnow().isoformat(timespec="seconds"),
+                    datetime.now(UTC).isoformat(timespec="seconds"),
                 ),
             )
     except (sqlite3.IntegrityError, psycopg.IntegrityError):

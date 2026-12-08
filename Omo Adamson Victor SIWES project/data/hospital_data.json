@@ -1,0 +1,144 @@
+{
+  "patients": [
+    {
+      "id": 1,
+      "name": "Ava Brooks",
+      "age": 32,
+      "department": "Cardiology",
+      "doctor": "Dr. Patel",
+      "condition": "Hypertension follow-up",
+      "status": "Admitted"
+    },
+    {
+      "id": 2,
+      "name": "Lucas Grant",
+      "age": 48,
+      "department": "Neurology",
+      "doctor": "Dr. Reynolds",
+      "condition": "Migraine management",
+      "status": "Outpatient"
+    },
+    {
+      "id": 3,
+      "name": "Mei Chen",
+      "age": 19,
+      "department": "Pediatrics",
+      "doctor": "Dr. Lewis",
+      "condition": "Asthma monitoring",
+      "status": "Critical"
+    },
+    {
+      "id": 4,
+      "name": "Daniel Scott",
+      "age": 56,
+      "department": "Orthopedics",
+      "doctor": "Dr. Singh",
+      "condition": "Post-op rehab",
+      "status": "Recovered"
+    }
+  ],
+  "appointments": [
+    {
+      "id": 1,
+      "patient": "Ava Brooks",
+      "date": "2026-10-06",
+      "time": "09:30",
+      "doctor": "Dr. Patel",
+      "department": "Cardiology",
+      "status": "Confirmed"
+    },
+    {
+      "id": 2,
+      "patient": "Lucas Grant",
+      "date": "2026-10-06",
+      "time": "11:00",
+      "doctor": "Dr. Reynolds",
+      "department": "Neurology",
+      "status": "Pending"
+    },
+    {
+      "id": 3,
+      "patient": "Mei Chen",
+      "date": "2026-10-07",
+      "time": "14:15",
+      "doctor": "Dr. Lewis",
+      "department": "Pediatrics",
+      "status": "Follow-up"
+    },
+    {
+      "id": 4,
+      "patient": "Daniel Scott",
+      "date": "2026-10-06",
+      "time": "16:45",
+      "doctor": "Dr. Singh",
+      "department": "Orthopedics",
+      "status": "Completed"
+    }
+  ],
+  "billing": [
+    {
+      "id": 1,
+      "patient": "Ava Brooks",
+      "service": "Cardiology consult",
+      "amount": 540,
+      "dueDate": "2026-10-06",
+      "status": "Paid"
+    },
+    {
+      "id": 2,
+      "patient": "Lucas Grant",
+      "service": "Neurology MRI",
+      "amount": 1280,
+      "dueDate": "2026-10-07",
+      "status": "Pending"
+    },
+    {
+      "id": 3,
+      "patient": "Mei Chen",
+      "service": "Pediatric asthma review",
+      "amount": 320,
+      "dueDate": "2026-10-06",
+      "status": "Overdue"
+    }
+  ],
+  "inventory": [
+    {
+      "id": 1,
+      "name": "Ibuprofen 200mg",
+      "category": "Pharmacy",
+      "quantity": 210,
+      "unitCost": 0.7,
+      "reorderLevel": 60
+    },
+    {
+      "id": 2,
+      "name": "Blood glucose strips",
+      "category": "Laboratory",
+      "quantity": 38,
+      "unitCost": 3.4,
+      "reorderLevel": 40
+    },
+    {
+      "id": 3,
+      "name": "Surgical gloves",
+      "category": "Surgical",
+      "quantity": 120,
+      "unitCost": 1.1,
+      "reorderLevel": 80
+    },
+    {
+      "id": 4,
+      "name": "IV fluids",
+      "category": "General",
+      "quantity": 54,
+      "unitCost": 4.2,
+      "reorderLevel": 25
+    }
+  ],
+  "metrics": {
+    "totalPatients": 1248,
+    "todayAppointments": 34,
+    "occupancyRate": 87,
+    "monthlyRevenue": 146800
+  }
+}

@@ -1027,3 +1027,53 @@ select:focus {
     grid-column: 1 / -1;
   }
 }
+
+/* RESPONSIVE DESIGN */
+
+/* Tablets */
+@media screen and (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+        position: relative;
+    }
+
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .dashboard-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile phones */
+@media screen and (max-width: 480px) {
+    .sidebar {
+        display: none;
+    }
+
+    .main-content {
+        width: 100%;
+        padding: 12px;
+        margin: 0;
+    }
+
+    .dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    input, select, textarea, button {
+        max-width: 100%;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}

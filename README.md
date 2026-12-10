@@ -14,8 +14,8 @@ A local hospital-management starter app built with **Python (Flask), HTML, CSS, 
 3. Set your own initial administrator login, then start the server:
 
    ```powershell
-   $env:CLINIC_ADMIN_EMAIL = "your-admin-email"
-   $env:CLINIC_ADMIN_PASSWORD = "use-a-unique-password-of-at-least-12-characters"
+   $env:CLINIC_ADMIN_EMAIL = "vehijeator@admincontrol"
+   $env:CLINIC_ADMIN_PASSWORD = "Vinijnr19$"
    python server.py
    ```
 
